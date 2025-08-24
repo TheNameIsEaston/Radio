@@ -1,0 +1,5 @@
+{
+  "name": "SiriusXM Radio Activator",
+  "description": "A web application to activate a SiriusXM radio by providing a Radio ID. This tool simulates the activation process step-by-step, providing real-time progress feedback.",
+  "requestFramePermissions": []
+}
